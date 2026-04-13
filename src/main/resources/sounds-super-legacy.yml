@@ -1,0 +1,53 @@
+#This configuration of sounds can only be used for 1.8 and below.
+sounds:
+  countdown:
+    activating:
+      sound: NOTE_SNARE_DRUM
+      volume: 0.5
+      pitch: 0.0
+
+    activated:
+      sound: ZOMBIE_WOODBREAK
+      volume: 0.5
+      pitch: 1.0
+
+    deactivating:
+      sound: NOTE_SNARE_DRUM
+      volume: 0.5
+      pitch: 0.0
+
+    deactivated:
+      sound: ZOMBIE_WOODBREAK
+      volume: 0.5
+      pitch: 1.0
+
+  magic-spell:
+    shoot:
+      sound: ENDERDRAGON_WINGS
+      volume: 0.5
+      pitch: 1.0
+
+    recharged:
+      sound: NOTE_PLING
+      volume: 0.5
+      pitch: 2.0
+
+    attacker-hit:
+      sound: SUCCESSFUL_HIT
+      volume: 0.5
+      pitch: 1.0
+
+    hit-player:
+      sound: EXPLODE
+      volume: 0.5
+      pitch: 1.0
+
+    hit-block:
+      sound: BLAZE_HIT
+      volume: 0.5
+      pitch: 1.0
+
+    player-protected-hit:
+      sound: ENDERMAN_TELEPORT
+      volume: 0.5
+      pitch: 1.0

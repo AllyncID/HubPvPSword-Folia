@@ -1,0 +1,12 @@
+messages:
+  chat:
+    pvp-mode:
+      activating: "&7Your &cPvP Mode &7will activate in &e%seconds%&7."
+      activated: "&7Your &cPvP Mode &7has been &aactivated&7!"
+      deactivating: "&7Your &cPvP Mode &7will deactivate in &e%seconds%&7."
+      deactivated: "&7Your &cPvP Mode &7has been &adeactivated&7!"
+
+    player-killed: "&e%player% &7was killed by &c%killer%&7!"
+    equipped: "&aYou equipped the &b%sword%&a!"
+    not-permission: "&cYou don't have permission to use this command."
+    blocked-command: "&cYou cannot use that command while being in PvP-Mode!"

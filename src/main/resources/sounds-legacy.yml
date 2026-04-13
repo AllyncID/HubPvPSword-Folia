@@ -1,0 +1,53 @@
+#This configuration of sounds can only be used for 1.9 to 1.12.
+sounds:
+  countdown:
+    activating:
+      sound: BLOCK_NOTE_SNARE
+      volume: 0.5
+      pitch: 0.0
+
+    activated:
+      sound: ENTITY_ZOMBIE_BREAK_DOOR_WOOD
+      volume: 0.5
+      pitch: 1.0
+
+    deactivating:
+      sound: BLOCK_NOTE_SNARE
+      volume: 0.5
+      pitch: 0.0
+
+    deactivated:
+      sound: ENTITY_ZOMBIE_BREAK_DOOR_WOOD
+      volume: 0.5
+      pitch: 1.0
+
+  magic-spell:
+    shoot:
+      sound: ENTITY_ENDERDRAGON_FLAP
+      volume: 0.5
+      pitch: 1.0
+
+    recharged:
+      sound: BLOCK_NOTE_PLING
+      volume: 0.5
+      pitch: 2.0
+
+    attacker-hit:
+      sound: ENTITY_ARROW_HIT_PLAYER
+      volume: 0.5
+      pitch: 1.0
+
+    hit-player:
+      sound: ENTITY_GENERIC_EXPLODE
+      volume: 0.5
+      pitch: 1.0
+
+    hit-block:
+      sound: ENTITY_BLAZE_HURT
+      volume: 0.5
+      pitch: 1
+
+    player-protected-hit:
+      sound: ENTITY_ENDERMEN_TELEPORT
+      volume: 0.5
+      pitch: 1.0

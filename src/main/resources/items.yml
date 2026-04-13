@@ -1,0 +1,58 @@
+items:
+  # If you do not want any enchantments applied set the level to -1.
+  sword:
+    material: DIAMOND_SWORD
+    data: 0
+    amount: 1
+    slot: 4
+    hide-attributes: true
+    displayname: "&aPvP Sword &7(Hold To Fight)"
+    enchantment: "DAMAGE_ALL"
+    enchantment-level: 1
+    custom-model-data: -1
+    lore:
+      - "&7Hold to activate &cPvP Mode&7!"
+
+  helmet:
+    material: DIAMOND_HELMET
+    data: 0
+    amount: 1
+    hide-attributes: true
+    displayname: "&cPvP Helmet"
+    enchantment: "PROTECTION_EXPLOSIONS"
+    enchantment-level: 3
+    custom-model-data: -1
+    lore: [ ]
+
+  chestplate:
+    material: DIAMOND_CHESTPLATE
+    data: 0
+    amount: 1
+    hide-attributes: true
+    displayname: "&cPvP Chestplate"
+    enchantment: "PROTECTION_EXPLOSIONS"
+    enchantment-level: 3
+    custom-model-data: -1
+    lore: [ ]
+
+  leggings:
+    material: DIAMOND_LEGGINGS
+    data: 0
+    amount: 1
+    hide-attributes: true
+    displayname: "&cPvP Leggings"
+    enchantment: "PROTECTION_EXPLOSIONS"
+    enchantment-level: 3
+    custom-model-data: -1
+    lore: [ ]
+
+  boots:
+    material: DIAMOND_BOOTS
+    data: 0
+    amount: 1
+    hide-attributes: true
+    displayname: "&cPvP Boots"
+    enchantment: "PROTECTION_EXPLOSIONS"
+    enchantment-level: 3
+    custom-model-data: -1
+    lore: [ ]

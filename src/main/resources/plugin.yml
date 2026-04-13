@@ -1,0 +1,16 @@
+name: HubPvPSword
+version: 6.0
+author: Allync
+main: me.allync.hubpvpsword.HubPvPSword
+api-version: '1.21'
+folia-supported: true
+commands:
+  HubPvPSword:
+    aliases: [hps]
+    usage: /<command>
+    permission: hubpvpsword.command
+permissions:
+  hubpvpsword.command:
+    default: op
+  hubpvpsword.magicspell:
+    default: op
